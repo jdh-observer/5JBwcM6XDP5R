@@ -6,7 +6,7 @@ jupyter:
       extension: .md
       format_name: markdown
       format_version: '1.3'
-      jupytext_version: 1.19.1
+      jupytext_version: 1.19.8
   kernelspec:
     display_name: Python 3 (ipykernel)
     language: python
@@ -171,7 +171,7 @@ import pandas as pd
 df = pd.read_csv("media/table1_photographs.CSV",sep=";")
 ```
 
-```python editable=true slideshow={"slide_type": ""} tags=["data-table", "table-photographs-*"] jdh={"module": "object", "object": {"source": ["Selection of historical photographs showing queues in European cities in the twentieth and twenty-first centuries"]}}
+```python editable=true jdh={"module": "object", "object": {"source": ["Selection of historical photographs showing queues in European cities in the twentieth and twenty-first centuries"]}} slideshow={"slide_type": ""} tags=["data-table", "table-photographs-*"]
 display(df)
 ```
 
